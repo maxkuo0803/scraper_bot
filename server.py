@@ -63,6 +63,7 @@ st.markdown("""
         border: 1px solid #333;
         border-radius: 10px;
         height: 50px;
+        line-height: 50px; /* Vertically center text */
         padding-left: 15px;
     }
     .stTextInput > div > div > input:focus {
